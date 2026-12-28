@@ -1,0 +1,507 @@
+Order_ID,Customer_ID,Order_Date,City,Region,Category,Segment,Payment_Mode,Units,Unit_Price,Unit_Cost,Discount,Customer_Rating
+ORD-3001,CUST-134,2026-08-02,Hyderabad,South,Beauty & Care,Consumer,Credit Card,9.0,760.0,444.43,0.2,3.8
+ORD-3002,CUST-198,2026-07-02,Bengaluru,South,Home & Kitchen,Consumer,UPI,,5180.0,3461.05,0.2,4.5
+ORD-3003,CUST-189,2026-08-24,Delhi,North,Beauty & Care,Corporate,Net Banking,2.0,390.0,243.9,0.1,3.7
+ORD-3004,CUST-190,2026-08-19,Hyderabad,South,Beauty & Care,Small Business,UPI,10.0,980.0,541.34,0.0,2.8
+ORD-3005,CUST-122,2026-02-03,Pune,West,Books,Small Business,Debit Card,10.0,770.0,469.55,0.2,3.3
+ORD-3006,CUST-191,2026-09-11,Delhi,North,Electronics,Corporate,Net Banking,5.0,28240.0,23197.54,0.1,4.0
+ORD-3007,CUST-176,2026-02-17,Hyderabad,South,Fashion,Corporate,UPI,8.0,2180.0,1176.21,0.0,3.8
+ORD-3008,CUST-210,2026-03-06,Delhi,North,Electronics,Corporate,UPI,1.0,33120.0,26070.62,0.1,4.2
+ORD-3009,CUST-213,2026-06-08,Pune,West,Home & Kitchen,Consumer,Debit Card,2.0,1520.0,1036.74,0.15,3.2
+ORD-3010,CUST-136,2026-03-11,Chennai,South,Home & Kitchen,Consumer,UPI,9.0,5710.0,3993.31,0.05,3.5
+ORD-3011,CUST-111,2026-01-31,Bengaluru,South,Books,Corporate,Debit Card,2.0,870.0,554.0,0.05,4.4
+ORD-3012,CUST-102,2026-06-16,Bengaluru,South,Beauty & Care,Consumer,Debit Card,10.0,1460.0,799.42,0.05,4.3
+ORD-3013,CUST-146,2026-08-01,Bengaluru,South,Electronics,Consumer,UPI,4.0,37740.0,31419.25,0.15,4.7
+ORD-3014,CUST-218,2026-03-30,Delhi,North,Electronics,Corporate,Credit Card,8.0,34580.0,28620.34,0.0,3.8
+ORD-3015,CUST-204,2026-04-19,Hyderabad,South,Fashion,Consumer,UPI,4.0,2570.0,1580.51,0.25,3.6
+ORD-3016,CUST-217,2026-09-16,Pune,West,Books,Consumer,Debit Card,8.0,470.0,284.29,0.2,4.1
+ORD-3017,CUST-152,2026-10-29,Pune,West,Electronics,Consumer,Net Banking,4.0,8600.0,6582.74,0.0,4.7
+ORD-3018,CUST-102,2026-05-03,Bengaluru,South,Fashion,Consumer,Credit Card,1.0,1890.0,1163.58,0.0,4.2
+ORD-3019,CUST-145,2026-11-21,mumbai ,West,Books,Small Business,Cash on Delivery,1.0,210.0,152.66,0.0,3.5
+ORD-3020,CUST-146,2026-06-30,Delhi,North,Home & Kitchen,Corporate,UPI,10.0,2980.0,2203.08,0.2,4.8
+ORD-3021,CUST-165,2026-10-02,Hyderabad,South,Books,Consumer,Debit Card,9.0,250.0,153.23,0.15,4.0
+ORD-3022,CUST-190,2026-08-13,Hyderabad,South,Home & Kitchen,Small Business,Net Banking,4.0,7280.0,4701.05,0.0,2.8
+ORD-3023,CUST-107,2026-07-28,Bengaluru,South,Books,Consumer,Cash on Delivery,4.0,240.0,156.18,0.1,3.5
+ORD-3024,CUST-150,2026-07-13,Mumbai,West,Electronics,Corporate,Credit Card,9.0,7350.0,6026.83,0.0,4.0
+ORD-3025,CUST-168,2026-01-19,Bengaluru,South,Electronics,Corporate,UPI,10.0,24050.0,20289.41,0.05,4.4
+ORD-3026,CUST-196,2026-09-12,Delhi,North,Beauty & Care,Consumer,UPI,10.0,2060.0,1237.78,0.25,
+ORD-3027,CUST-148,2026-11-04,Hyderabad,South,Home & Kitchen,Consumer,UPI,10.0,7150.0,5363.09,0.05,3.6
+ORD-3028,CUST-196,2026-09-16,Hyderabad,South,Home & Kitchen,Consumer,Credit Card,8.0,5420.0,3590.3,0.0,3.5
+ORD-3029,CUST-120,2026-03-03,Pune,West,Beauty & Care,Consumer,UPI,10.0,2090.0,1047.75,0.15,4.5
+ORD-3030,CUST-139,2026-06-19,Mumbai,West,Home & Kitchen,Consumer,UPI,11.0,8190.0,5999.17,0.05,4.1
+ORD-3031,CUST-210,2026-08-20,Chennai,South,Fashion,Consumer,Net Banking,3.0,1840.0,1046.68,0.0,3.0
+ORD-3032,CUST-136,2026-12-14,Mumbai,West,Fashion,Small Business,Cash on Delivery,4.0,1710.0,934.43,0.05,4.2
+ORD-3033,CUST-127,2026-06-20,Pune,West,Electronics,Corporate,Credit Card,2.0,26740.0,22932.49,0.25,3.7
+ORD-3034,CUST-191,2026-09-28,Pune,West,Fashion,Corporate,UPI,6.0,1410.0,857.63,0.0,3.0
+ORD-3035,CUST-178,2026-12-14,Bengaluru,South,Fashion,Consumer,Credit Card,3.0,3510.0,1913.84,0.15,3.3
+ORD-3036,CUST-208,2026-07-09,Pune,West,Fashion,Small Business,UPI,2.0,1270.0,754.95,0.1,2.8
+ORD-3037,CUST-111,2026-09-29,Pune,West,Home & Kitchen,Corporate,Credit Card,10.0,8040.0,6262.18,0.1,5.0
+ORD-3038,CUST-126,2026-08-14,Pune,West,Beauty & Care,Corporate,Credit Card,8.0,980.0,493.5,0.0,4.1
+ORD-3039,CUST-113,2026-09-03,Hyderabad,South,Beauty & Care,Consumer,Debit Card,6.0,590.0,306.89,0.0,4.8
+ORD-3040,CUST-195,2026-12-01,Pune,West,Home & Kitchen,Consumer,UPI,3.0,2080.0,1439.35,0.1,3.2
+ORD-3041,CUST-118,2026-06-15,Delhi,North,Beauty & Care,Consumer,UPI,6.0,1960.0,1158.1,0.05,4.2
+ORD-3042,CUST-112,2026-04-23,Bengaluru,South,Fashion,Small Business,Net Banking,4.0,2220.0,1250.79,0.0,2.9
+ORD-3043,CUST-127,2026-05-10,Hyderabad,South,Books,Small Business,Net Banking,1.0,340.0,240.23,0.25,4.0
+ORD-3044,CUST-119,2026-08-08,Bengaluru,South,Home & Kitchen,Small Business,Credit Card,6.0,5590.0,3871.57,0.1,
+ORD-3045,CUST-130,2026-10-15,Hyderabad,South,Electronics,Small Business,Credit Card,8.0,26960.0,20986.67,0.2,3.9
+ORD-3046,CUST-151,2026-01-11,Hyderabad,South,Books,Small Business,Credit Card,9.0,430.0,283.4,,4.0
+ORD-3047,CUST-202,2026-05-31,Mumbai,West,Home & Kitchen,Small Business,Credit Card,,1510.0,1175.69,0.2,4.0
+ORD-3048,CUST-136,2026-06-28,Mumbai,West,Electronics,Consumer,Debit Card,2.0,7020.0,6029.9,0.0,
+ORD-3049,CUST-178,2026-03-10,Chennai,South,Electronics,Corporate,Credit Card,5.0,31220.0,25754.11,0.25,4.9
+ORD-3050,CUST-129,2026-03-29,Hyderabad,South,Beauty & Care,Corporate,UPI,10.0,750.0,403.16,0.05,4.8
+ORD-3051,CUST-218,2026-05-16,Hyderabad,South,Fashion,Consumer,Cash on Delivery,2.0,1060.0,604.95,0.25,3.9
+ORD-3052,CUST-115,2026-01-27,Delhi,North,Fashion,Corporate,Credit Card,,1530.0,812.62,0.1,4.4
+ORD-3053,CUST-136,2026-10-31,Hyderabad,South,Beauty & Care,Consumer,UPI,6.0,1990.0,1076.42,0.1,4.8
+ORD-3054,CUST-106,2026-04-24,pune ,West,Books,Corporate,UPI,3.0,710.0,444.31,0.15,4.3
+ORD-3055,CUST-198,2026-11-17,Hyderabad,South,Home & Kitchen,Consumer,UPI,3.0,5920.0,3803.17,0.1,3.7
+ORD-3056,CUST-176,2026-02-16,Mumbai,West,Beauty & Care,Corporate,Debit Card,6.0,2090.0,1237.75,0.15,3.8
+ORD-3057,CUST-211,2026-05-12,Delhi,North,Books,Corporate,UPI,8.0,880.0,568.52,0.1,3.1
+ORD-3058,CUST-173,2026-01-24,Pune,West,Electronics,Consumer,UPI,5.0,31930.0,25251.53,0.15,4.0
+ORD-3059,CUST-197,2026-12-15,Bengaluru,South,Home & Kitchen,Corporate,Net Banking,1.0,5220.0,4054.42,0.1,5.0
+ORD-3060,CUST-153,2026-06-20,Mumbai,West,Home & Kitchen,Consumer,Credit Card,8.0,7950.0,5706.35,0.0,3.3
+ORD-3061,CUST-218,2026-03-09,Mumbai,West,Electronics,Consumer,Cash on Delivery,4.0,26450.0,21017.06,0.2,3.6
+ORD-3062,CUST-218,2026-06-22,Mumbai,West,Books,Corporate,Credit Card,11.0,870.0,646.35,0.1,4.2
+ORD-3063,CUST-140,2026-07-22,Mumbai,West,Home & Kitchen,Corporate,Net Banking,10.0,1790.0,1301.0,0.25,3.5
+ORD-3064,CUST-217,2026-08-12,Hyderabad,South,Books,Consumer,Credit Card,6.0,260.0,158.05,0.2,3.3
+ORD-3065,CUST-113,2026-04-17,Delhi,North,Electronics,Consumer,UPI,6.0,31520.0,24644.89,0.05,5.0
+ORD-3066,CUST-199,2026-09-16,Mumbai,West,Home & Kitchen,Consumer,UPI,8.0,5380.0,3772.25,0.1,3.9
+ORD-3067,CUST-209,2026-06-20,Bengaluru,South,Home & Kitchen,Small Business,UPI,11.0,1920.0,1284.59,0.0,
+ORD-3068,CUST-156,2026-02-06,Delhi,North,Books,Corporate,UPI,11.0,550.0,340.77,0.15,4.3
+ORD-3069,CUST-138,2026-04-04,Hyderabad,South,Home & Kitchen,Corporate,Credit Card,7.0,3380.0,2390.63,0.05,5.0
+ORD-3070,CUST-216,2026-03-29,Bengaluru,South,Electronics,Small Business,Cash on Delivery,4.0,22460.0,17430.24,0.15,4.3
+ORD-3071,CUST-162,2026-01-10,Pune,West,Home & Kitchen,Small Business,UPI,6.0,5480.0,4178.81,0.15,3.8
+ORD-3072,CUST-135,2026-08-17,Bengaluru,South,Electronics,Small Business,Credit Card,3.0,28530.0,21879.94,0.0,4.4
+ORD-3073,CUST-125,2026-11-22,Pune,West,Home & Kitchen,Consumer,UPI,8.0,6750.0,4814.3,0.1,4.7
+ORD-3074,CUST-184,2026-04-13,Pune,West,Beauty & Care,Consumer,Debit Card,8.0,1080.0,540.35,0.05,4.5
+ORD-3075,CUST-105,2026-08-11,Bengaluru,South,Fashion,Consumer,UPI,6.0,2160.0,1411.63,0.25,3.7
+ORD-3076,CUST-207,2026-05-09,Mumbai,West,Fashion,Corporate,UPI,1.0,2360.0,1305.84,0.0,4.3
+ORD-3077,CUST-121,2026-01-25,Hyderabad,South,Fashion,Consumer,Debit Card,10.0,3260.0,2062.21,0.0,4.3
+ORD-3078,CUST-119,2026-10-13,Hyderabad,South,Fashion,Consumer,UPI,7.0,1400.0,805.3,0.0,4.7
+ORD-3079,CUST-134,2026-10-31,Chennai,South,Fashion,Small Business,Cash on Delivery,4.0,2380.0,1439.1,0.0,3.6
+ORD-3080,CUST-185,2026-12-03,Mumbai,West,Fashion,Consumer,Cash on Delivery,10.0,2020.0,1340.54,0.0,4.0
+ORD-3081,CUST-199,2026-07-06,Bengaluru,South,Fashion,Small Business,Credit Card,3.0,1590.0,949.78,0.05,4.3
+ORD-3082,CUST-128,2026-12-10,Chennai,South,Fashion,Consumer,Credit Card,5.0,700.0,400.0,0.1,4.2
+ORD-3083,CUST-218,2026-05-13,Mumbai,West,Beauty & Care,Small Business,UPI,4.0,940.0,558.36,0.05,4.4
+ORD-3084,CUST-178,2026-05-03,Delhi,North,Fashion,Consumer,Credit Card,5.0,810.0,476.9,0.2,3.4
+ORD-3085,CUST-203,2026-10-08,Bengaluru,South,Beauty & Care,Small Business,Debit Card,10.0,1940.0,1071.48,0.15,5.0
+ORD-3086,CUST-148,2026-04-17,Hyderabad,South,Home & Kitchen,Corporate,UPI,6.0,2270.0,1466.37,0.0,5.0
+ORD-3087,CUST-175,2026-01-15,Bengaluru,South,Fashion,Consumer,UPI,5.0,850.0,574.83,0.15,4.5
+ORD-3088,CUST-181,2026-05-10,Chennai,South,Beauty & Care,Consumer,Credit Card,8.0,1720.0,983.68,0.2,4.8
+ORD-3089,CUST-194,2026-01-08,Chennai,South,Home & Kitchen,Consumer,Net Banking,7.0,4700.0,3428.35,0.15,3.7
+ORD-3090,CUST-105,2026-10-13,Hyderabad,South,Home & Kitchen,Corporate,Cash on Delivery,4.0,1780.0,1343.83,0.05,5.0
+ORD-3091,CUST-198,2026-04-07,Mumbai,West,Fashion,Consumer,UPI,2.0,1460.0,884.36,0.1,3.9
+ORD-3092,CUST-196,2026-04-12,Delhi,North,Fashion,Small Business,UPI,4.0,3180.0,1961.44,0.05,4.4
+ORD-3093,CUST-203,2026-05-28,Mumbai,West,Fashion,Corporate,Debit Card,11.0,920.0,531.05,0.1,3.6
+ORD-3094,CUST-188,2026-09-13,Hyderabad,South,Electronics,Consumer,Net Banking,8.0,22510.0,18564.34,0.2,3.9
+ORD-3095,CUST-180,2026-06-15,Mumbai,West,Beauty & Care,Small Business,UPI,1.0,400.0,222.72,0.0,4.3
+ORD-3096,CUST-111,2026-11-07,Delhi,North,Home & Kitchen,Corporate,Cash on Delivery,6.0,3770.0,2841.35,0.05,4.3
+ORD-3097,CUST-130,2026-01-29,Delhi,North,Electronics,Consumer,Credit Card,5.0,10990.0,9105.08,0.15,4.1
+ORD-3098,CUST-103,2026-11-30,mumbai ,West,Beauty & Care,Corporate,Cash on Delivery,5.0,630.0,336.49,0.0,4.4
+ORD-3099,CUST-112,2026-10-18,Delhi,North,Fashion,Corporate,Debit Card,7.0,930.0,558.18,0.05,5.0
+ORD-3100,CUST-170,2026-02-16,Hyderabad,South,Books,Consumer,UPI,3.0,270.0,197.07,0.2,4.8
+ORD-3101,CUST-174,2026-09-01,Delhi,North,Fashion,Consumer,Cash on Delivery,3.0,860.0,508.64,0.05,
+ORD-3102,CUST-212,2026-01-10,Bengaluru,South,Books,Consumer,UPI,8.0,520.0,321.23,0.15,4.7
+ORD-3103,CUST-185,2026-09-25,Delhi,North,Electronics,Consumer,Net Banking,10.0,10180.0,7661.85,0.0,4.5
+ORD-3104,CUST-128,2026-11-29,Pune,West,Electronics,Small Business,UPI,6.0,33790.0,28450.95,0.1,4.4
+ORD-3105,CUST-144,2026-04-29,Bengaluru,South,Home & Kitchen,Consumer,UPI,,5170.0,3985.45,0.0,4.1
+ORD-3106,CUST-198,2026-01-12,Mumbai,West,Beauty & Care,Corporate,UPI,6.0,850.0,549.97,0.15,3.9
+ORD-3107,CUST-170,2026-09-07,Mumbai,West,Electronics,Consumer,Credit Card,1.0,17740.0,14207.5,0.1,4.6
+ORD-3108,CUST-142,2026-09-11,Mumbai,West,Fashion,Corporate,Credit Card,7.0,860.0,516.22,0.0,4.2
+ORD-3109,CUST-190,2026-06-24,Mumbai,West,Electronics,Consumer,UPI,4.0,22470.0,18557.01,0.15,5.0
+ORD-3110,CUST-197,2026-06-27,Pune,West,Electronics,Corporate,Cash on Delivery,10.0,17660.0,13339.36,0.05,4.1
+ORD-3111,CUST-143,2026-10-09,Delhi,North,Electronics,Small Business,Credit Card,6.0,28640.0,22429.49,0.15,4.2
+ORD-3112,CUST-157,2026-11-20,Mumbai,West,Electronics,Small Business,UPI,6.0,17710.0,13597.68,0.0,5.0
+ORD-3113,CUST-200,2026-06-12,Pune,West,Electronics,Corporate,UPI,10.0,37270.0,28125.05,0.2,3.6
+ORD-3114,CUST-177,2026-05-06,Mumbai,West,Home & Kitchen,Corporate,Credit Card,5.0,8200.0,6351.69,0.1,3.6
+ORD-3115,CUST-178,2026-08-16,Delhi,North,Home & Kitchen,Consumer,Credit Card,10.0,6460.0,4740.72,0.05,3.0
+ORD-3116,CUST-159,2026-05-29,Hyderabad,South,Beauty & Care,Consumer,UPI,3.0,1390.0,777.03,0.05,4.5
+ORD-3117,CUST-158,2026-03-23,bengaluru ,South,Electronics,Consumer,Debit Card,8.0,11840.0,8979.05,0.0,3.4
+ORD-3118,CUST-153,2026-03-08,Hyderabad,South,Beauty & Care,Small Business,Credit Card,6.0,490.0,284.74,0.2,3.5
+ORD-3119,CUST-188,2026-08-04,Delhi,North,Electronics,Corporate,Net Banking,9.0,17590.0,13647.24,0.05,3.8
+ORD-3120,CUST-202,2026-10-25,Mumbai,West,Home & Kitchen,Consumer,UPI,1.0,2810.0,2091.12,0.05,4.3
+ORD-3121,CUST-200,2026-10-26,Mumbai,West,Books,Consumer,Credit Card,7.0,840.0,510.1,0.1,3.6
+ORD-3122,CUST-191,2026-12-06,Mumbai,West,Beauty & Care,Corporate,Credit Card,2.0,1460.0,930.16,0.1,4.9
+ORD-3123,CUST-138,2026-01-18,Hyderabad,South,Fashion,Consumer,UPI,5.0,3120.0,2117.17,0.05,5.0
+ORD-3124,CUST-121,2026-10-06,Delhi,North,Fashion,Consumer,UPI,7.0,1020.0,576.29,0.2,3.9
+ORD-3125,CUST-171,2026-07-13,Delhi,North,Home & Kitchen,Consumer,UPI,11.0,2680.0,1791.97,0.15,3.0
+ORD-3126,CUST-182,2026-09-22,Chennai,South,Home & Kitchen,Small Business,Credit Card,11.0,3000.0,1998.02,0.0,4.8
+ORD-3127,CUST-170,2026-02-13,Bengaluru,South,Beauty & Care,Consumer,Credit Card,6.0,2100.0,1269.69,0.15,4.8
+ORD-3128,CUST-168,2026-08-31,Bengaluru,South,Books,Corporate,UPI,8.0,890.0,621.46,0.0,3.8
+ORD-3129,CUST-137,2026-10-24,Pune,West,Home & Kitchen,Small Business,UPI,5.0,5800.0,4272.45,0.0,5.0
+ORD-3130,CUST-154,2026-03-30,Delhi,North,Books,Corporate,UPI,4.0,500.0,357.33,0.1,3.8
+ORD-3131,CUST-122,2026-09-13,Hyderabad,South,Electronics,Corporate,UPI,1.0,14620.0,11081.61,0.05,5.0
+ORD-3132,CUST-112,2026-05-13,Pune,West,Electronics,Corporate,UPI,4.0,14860.0,11300.07,0.15,5.0
+ORD-3133,CUST-179,2026-04-07,Chennai,South,Electronics,Small Business,Net Banking,1.0,13050.0,10949.43,0.05,3.0
+ORD-3134,CUST-143,2026-10-08,Chennai,South,Fashion,Consumer,UPI,5.0,1330.0,728.4,0.0,4.9
+ORD-3135,CUST-125,2026-03-15,Pune,West,Fashion,Small Business,Cash on Delivery,2.0,1300.0,805.08,0.0,1.9
+ORD-3136,CUST-121,2026-10-31,Pune,West,Home & Kitchen,Corporate,Credit Card,8.0,5340.0,3814.38,0.0,2.9
+ORD-3137,CUST-116,2026-06-12,Mumbai,West,Fashion,Consumer,UPI,9.0,1700.0,1024.68,0.0,4.7
+ORD-3138,CUST-159,2026-06-27,Bengaluru,South,Beauty & Care,Consumer,Net Banking,3.0,1070.0,662.67,0.2,4.1
+ORD-3139,CUST-165,2026-06-06,Hyderabad,South,Electronics,Small Business,Debit Card,5.0,7980.0,6721.42,0.0,
+ORD-3140,CUST-184,2026-04-22,Bengaluru,South,Books,Small Business,UPI,6.0,500.0,306.67,0.05,4.1
+ORD-3141,CUST-139,2026-06-15,Mumbai,West,Fashion,Consumer,UPI,6.0,3170.0,1908.6,0.1,3.6
+ORD-3142,CUST-192,2026-11-30,Bengaluru,South,Electronics,Consumer,UPI,8.0,8370.0,6912.84,0.0,3.4
+ORD-3143,CUST-204,2026-03-02,Bengaluru,South,Beauty & Care,Consumer,UPI,2.0,1130.0,619.65,0.0,4.2
+ORD-3144,CUST-218,2026-01-09,Hyderabad,South,Fashion,Corporate,UPI,1.0,1840.0,1104.46,0.0,4.2
+ORD-3145,CUST-166,2026-10-25,Chennai,South,Beauty & Care,Corporate,UPI,10.0,2060.0,1116.63,,4.7
+ORD-3146,CUST-102,2026-09-18,Hyderabad,South,Fashion,Consumer,Credit Card,7.0,1900.0,1166.39,0.1,3.9
+ORD-3147,CUST-142,2026-07-20,Mumbai,West,Beauty & Care,Corporate,Cash on Delivery,3.0,2010.0,1158.81,0.0,4.1
+ORD-3148,CUST-106,2026-03-01,Chennai,South,Fashion,Corporate,Credit Card,5.0,3360.0,1840.22,0.2,3.5
+ORD-3149,CUST-205,2026-09-30,Mumbai,West,Home & Kitchen,Consumer,Debit Card,10.0,7220.0,5437.01,0.05,2.9
+ORD-3150,CUST-206,2026-09-07,Mumbai,West,Fashion,Small Business,UPI,4.0,3090.0,2002.21,0.2,3.7
+ORD-3151,CUST-147,2026-02-16,Chennai,South,Fashion,Corporate,Debit Card,2.0,980.0,621.12,0.2,4.3
+ORD-3152,CUST-116,2026-07-10,Hyderabad,South,Books,Consumer,UPI,10.0,710.0,507.8,0.0,4.0
+ORD-3153,CUST-122,2026-09-20,Delhi,North,Books,Small Business,UPI,10.0,840.0,524.98,0.1,4.2
+ORD-3154,CUST-173,2026-04-01,Hyderabad,South,Books,Small Business,UPI,5.0,340.0,229.16,0.0,4.4
+ORD-3155,CUST-101,2026-06-02,Mumbai,West,Home & Kitchen,Consumer,Credit Card,4.0,8260.0,5868.42,0.15,4.2
+ORD-3156,CUST-149,2026-06-21,Mumbai,West,Beauty & Care,Consumer,Credit Card,5.0,1630.0,1000.22,0.2,4.7
+ORD-3157,CUST-188,2026-09-15,Mumbai,West,Fashion,Corporate,Cash on Delivery,10.0,2470.0,1597.73,0.2,
+ORD-3158,CUST-194,2026-09-25,Pune,West,Electronics,Small Business,UPI,10.0,9470.0,7360.14,0.1,4.5
+ORD-3159,CUST-190,2026-03-02,Delhi,North,Fashion,Consumer,Credit Card,1.0,1940.0,1261.47,0.1,4.3
+ORD-3160,CUST-207,2026-02-21,Hyderabad,South,Fashion,Consumer,UPI,5.0,2800.0,1726.13,0.1,4.9
+ORD-3161,CUST-126,2026-03-13,Hyderabad,South,Home & Kitchen,Consumer,UPI,11.0,3520.0,2676.75,0.0,4.2
+ORD-3162,CUST-204,2026-03-28,Hyderabad,South,Books,Consumer,Credit Card,9.0,720.0,493.96,0.1,3.2
+ORD-3163,CUST-154,2026-04-25,Bengaluru,South,Books,Consumer,UPI,10.0,410.0,279.77,0.1,4.0
+ORD-3164,CUST-109,2026-08-18,Delhi,North,Electronics,Consumer,Debit Card,9.0,24700.0,18544.62,,
+ORD-3165,CUST-135,2026-03-10,Mumbai,West,Beauty & Care,Corporate,Cash on Delivery,4.0,1480.0,934.12,0.05,5.0
+ORD-3166,CUST-136,2026-02-27,Bengaluru,South,Electronics,Consumer,Cash on Delivery,10.0,14710.0,12030.51,0.0,3.7
+ORD-3167,CUST-207,2026-07-20,Chennai,South,Electronics,Consumer,UPI,2.0,24830.0,20873.12,0.1,4.9
+ORD-3168,CUST-102,2026-05-04,Hyderabad,South,Books,Corporate,UPI,7.0,740.0,516.46,0.15,5.0
+ORD-3169,CUST-103,2026-09-26,Chennai,South,Electronics,Consumer,UPI,9.0,31710.0,26899.11,0.1,5.0
+ORD-3170,CUST-125,2026-05-05,Pune,West,Electronics,Small Business,UPI,8.0,26430.0,20091.44,0.15,4.4
+ORD-3171,CUST-141,2026-07-24,Bengaluru,South,Home & Kitchen,Small Business,UPI,2.0,4100.0,3077.22,0.05,4.4
+ORD-3172,CUST-114,2026-10-21,Mumbai,West,Electronics,Small Business,Cash on Delivery,5.0,6720.0,5222.62,0.1,3.8
+ORD-3173,CUST-191,2026-02-28,Delhi,North,Books,Consumer,UPI,8.0,230.0,147.21,0.15,3.3
+ORD-3174,CUST-190,2026-02-01,Hyderabad,South,Home & Kitchen,Consumer,Net Banking,6.0,6970.0,4677.92,0.2,3.9
+ORD-3175,CUST-195,2026-02-02,Bengaluru,South,Home & Kitchen,Consumer,Credit Card,9.0,5090.0,3768.44,0.15,3.3
+ORD-3176,CUST-115,2026-03-26,Delhi,North,Fashion,Consumer,UPI,2.0,3450.0,2253.99,0.25,4.0
+ORD-3177,CUST-125,2026-11-21,Chennai,South,Home & Kitchen,Consumer,UPI,1.0,6600.0,4475.65,0.0,4.6
+ORD-3178,CUST-156,2026-09-09,Mumbai,West,Home & Kitchen,Corporate,Debit Card,2.0,7820.0,6042.81,0.05,
+ORD-3179,CUST-105,2026-06-13,Delhi,North,Home & Kitchen,Corporate,Credit Card,8.0,7110.0,4726.91,0.05,3.4
+ORD-3180,CUST-158,2026-04-23,Hyderabad,South,Books,Consumer,UPI,7.0,810.0,569.57,0.1,3.2
+ORD-3181,CUST-129,2026-01-19,Hyderabad,South,Fashion,Corporate,Credit Card,5.0,2320.0,1424.28,0.1,5.0
+ORD-3182,CUST-130,2026-04-28,Bengaluru,South,Fashion,Consumer,UPI,5.0,890.0,528.58,0.05,3.9
+ORD-3183,CUST-213,2026-02-09,Hyderabad,South,Fashion,Consumer,Debit Card,6.0,3380.0,1787.8,0.2,4.0
+ORD-3184,CUST-170,2026-11-16,Chennai,South,Electronics,Consumer,UPI,10.0,10150.0,8161.12,0.0,5.0
+ORD-3185,CUST-194,2026-02-08,Delhi,North,Fashion,Consumer,Debit Card,6.0,670.0,374.66,0.05,4.5
+ORD-3186,CUST-208,2026-03-28,Hyderabad,South,Fashion,Corporate,UPI,5.0,3370.0,1879.29,0.05,3.5
+ORD-3187,CUST-210,2026-08-23,Hyderabad,South,Fashion,Consumer,Debit Card,2.0,3590.0,2116.51,0.25,5.0
+ORD-3188,CUST-109,2026-07-11,Bengaluru,South,Fashion,Corporate,Credit Card,11.0,1340.0,770.79,0.1,4.5
+ORD-3189,CUST-129,2026-09-13,Delhi,North,Electronics,Consumer,UPI,9.0,14000.0,11333.26,0.05,3.7
+ORD-3190,CUST-136,2026-02-01,Mumbai,West,Fashion,Small Business,UPI,10.0,1730.0,1070.15,0.2,4.9
+ORD-3191,CUST-129,2026-10-08,Chennai,South,Electronics,Consumer,Cash on Delivery,5.0,18520.0,14924.33,0.15,4.0
+ORD-3192,CUST-128,2026-09-12,Hyderabad,South,Home & Kitchen,Corporate,Net Banking,10.0,6610.0,4732.08,0.15,4.4
+ORD-3193,CUST-177,2026-04-14,Hyderabad,South,Fashion,Consumer,Cash on Delivery,11.0,1170.0,715.6,0.05,4.4
+ORD-3194,CUST-115,2026-09-16,Hyderabad,South,Electronics,Consumer,UPI,7.0,8230.0,6481.18,0.0,4.8
+ORD-3195,CUST-171,2026-11-24,Delhi,North,Home & Kitchen,Corporate,Credit Card,3.0,6400.0,4519.99,,4.5
+ORD-3196,CUST-146,2026-09-10,Pune,West,Electronics,Small Business,Credit Card,9.0,6870.0,5895.69,0.05,3.6
+ORD-3197,CUST-110,2026-08-16,Hyderabad,South,Electronics,Consumer,Credit Card,1.0,35940.0,28958.49,0.1,5.0
+ORD-3198,CUST-121,2026-09-05,Hyderabad,South,Electronics,Corporate,UPI,10.0,31940.0,25459.43,0.1,4.0
+ORD-3199,CUST-130,2026-06-03,Hyderabad,South,Electronics,Consumer,Credit Card,3.0,26980.0,21148.77,0.05,4.1
+ORD-3200,CUST-138,2026-03-27,hyderabad ,South,Fashion,Consumer,Net Banking,1.0,3100.0,1684.47,0.0,3.8
+ORD-3201,CUST-202,2026-07-23,Bengaluru,South,Electronics,Consumer,UPI,6.0,31630.0,27153.47,0.0,4.4
+ORD-3202,CUST-134,2026-08-24,Chennai,South,Beauty & Care,Corporate,UPI,9.0,1800.0,900.98,0.0,4.0
+ORD-3203,CUST-161,2026-11-19,Hyderabad,South,Electronics,Consumer,UPI,10.0,30020.0,25342.03,0.25,3.7
+ORD-3204,CUST-210,2026-08-11,Hyderabad,South,Books,Consumer,Debit Card,9.0,230.0,161.47,0.15,4.5
+ORD-3205,CUST-189,2026-01-19,Hyderabad,South,Fashion,Consumer,Credit Card,3.0,3170.0,2014.7,0.05,3.2
+ORD-3206,CUST-110,2026-10-24,Delhi,North,Fashion,Corporate,Credit Card,11.0,3800.0,2519.52,0.15,4.0
+ORD-3207,CUST-178,2026-09-07,Chennai,South,Books,Consumer,Credit Card,7.0,660.0,451.54,0.0,3.4
+ORD-3208,CUST-200,2026-02-22,Hyderabad,South,Fashion,Corporate,Cash on Delivery,9.0,1980.0,1255.46,0.2,2.5
+ORD-3209,CUST-197,2026-02-26,Chennai,South,Home & Kitchen,Corporate,UPI,8.0,6350.0,4603.67,0.15,3.8
+ORD-3210,CUST-197,2026-05-09,Chennai,South,Home & Kitchen,Consumer,UPI,10.0,7030.0,5261.09,0.05,5.0
+ORD-3211,CUST-192,2026-07-05,Mumbai,West,Beauty & Care,Small Business,Cash on Delivery,5.0,730.0,458.59,0.25,5.0
+ORD-3212,CUST-185,2026-07-25,Mumbai,West,Electronics,Corporate,Cash on Delivery,5.0,35740.0,26876.15,0.15,4.3
+ORD-3213,CUST-190,2026-11-11,Pune,West,Books,Consumer,Debit Card,,840.0,563.97,0.1,2.9
+ORD-3214,CUST-101,2026-04-02,Bengaluru,South,Electronics,Consumer,Credit Card,8.0,17520.0,14738.68,0.0,3.1
+ORD-3215,CUST-106,2026-08-01,Hyderabad,South,Fashion,Consumer,UPI,1.0,3100.0,1775.23,0.05,4.5
+ORD-3216,CUST-196,2026-09-09,Pune,West,Home & Kitchen,Corporate,Debit Card,9.0,3140.0,2262.23,0.0,4.4
+ORD-3217,CUST-137,2026-04-28,Bengaluru,South,Fashion,Small Business,UPI,9.0,1140.0,763.85,0.15,2.7
+ORD-3218,CUST-161,2026-01-13,Pune,West,Fashion,Corporate,UPI,4.0,2390.0,1300.98,0.0,
+ORD-3219,CUST-109,2026-04-01,Hyderabad,South,Electronics,Small Business,UPI,5.0,17860.0,14848.33,,5.0
+ORD-3220,CUST-135,2026-04-13,Bengaluru,South,Home & Kitchen,Corporate,Net Banking,10.0,7080.0,5323.41,0.1,3.9
+ORD-3221,CUST-164,2026-12-14,Hyderabad,South,Fashion,Consumer,UPI,10.0,880.0,500.14,0.2,3.4
+ORD-3222,CUST-195,2026-07-14,Delhi,North,Beauty & Care,Consumer,Net Banking,2.0,1110.0,626.69,0.0,3.2
+ORD-3223,CUST-161,2026-03-29,Mumbai,West,Home & Kitchen,Corporate,Credit Card,3.0,4360.0,2943.29,0.0,4.1
+ORD-3224,CUST-131,2026-12-17,Mumbai,West,Beauty & Care,Small Business,Debit Card,9.0,870.0,446.63,0.05,3.7
+ORD-3225,CUST-202,2026-03-28,Bengaluru,South,Fashion,Consumer,UPI,2.0,3550.0,2412.24,0.2,3.7
+ORD-3226,CUST-129,2026-03-06,Hyderabad,South,Home & Kitchen,Corporate,Cash on Delivery,5.0,8380.0,6150.19,0.15,5.0
+ORD-3227,CUST-141,2026-11-16,Bengaluru,South,Fashion,Consumer,UPI,8.0,1440.0,849.99,0.0,3.9
+ORD-3228,CUST-142,2026-09-28,Mumbai,West,Beauty & Care,Consumer,Cash on Delivery,10.0,850.0,429.6,0.15,4.8
+ORD-3229,CUST-117,2026-05-06,Pune,West,Books,Consumer,Credit Card,4.0,580.0,362.21,0.0,3.8
+ORD-3230,CUST-205,2026-03-16,Pune,West,Beauty & Care,Corporate,UPI,5.0,1270.0,767.64,0.05,4.3
+ORD-3231,CUST-220,2026-09-02,Mumbai,West,Electronics,Small Business,Debit Card,3.0,35290.0,28857.92,0.2,5.0
+ORD-3232,CUST-178,2026-05-09,Hyderabad,South,Fashion,Small Business,Credit Card,11.0,3280.0,2154.82,0.1,4.2
+ORD-3233,CUST-136,2026-03-08,Hyderabad,South,Home & Kitchen,Small Business,Cash on Delivery,2.0,2240.0,1621.28,0.05,
+ORD-3234,CUST-191,2026-03-08,Mumbai,West,Beauty & Care,Small Business,Debit Card,4.0,2010.0,1173.95,0.1,4.0
+ORD-3235,CUST-177,2026-01-17,Pune,West,Home & Kitchen,Consumer,UPI,2.0,1850.0,1334.47,0.05,4.2
+ORD-3236,CUST-107,2026-10-01,Pune,West,Home & Kitchen,Consumer,UPI,9.0,6600.0,4292.25,0.0,3.7
+ORD-3237,CUST-166,2026-05-26,Hyderabad,South,Home & Kitchen,Consumer,UPI,8.0,6560.0,4275.17,0.0,5.0
+ORD-3238,CUST-125,2026-10-20,Pune,West,Home & Kitchen,Corporate,Credit Card,7.0,2830.0,2073.08,0.0,3.8
+ORD-3239,CUST-115,2026-04-09,Pune,West,Home & Kitchen,Consumer,Cash on Delivery,1.0,3070.0,2322.21,0.0,3.8
+ORD-3240,CUST-209,2026-04-15,Mumbai,West,Electronics,Small Business,Cash on Delivery,10.0,15710.0,13009.21,0.2,4.9
+ORD-3241,CUST-125,2026-01-19,Mumbai,West,Fashion,Consumer,UPI,6.0,2810.0,1694.98,0.2,4.2
+ORD-3242,CUST-155,2026-10-08,Bengaluru,South,Beauty & Care,Consumer,UPI,7.0,2170.0,1088.62,0.0,2.8
+ORD-3243,CUST-202,2026-05-17,Chennai,South,Books,Consumer,UPI,9.0,640.0,427.28,0.0,4.2
+ORD-3244,CUST-117,2026-02-28,Pune,West,Books,Small Business,Net Banking,3.0,490.0,335.78,0.25,4.4
+ORD-3245,CUST-213,2026-03-08,Mumbai,West,Fashion,Corporate,Debit Card,7.0,3320.0,1994.76,0.2,4.1
+ORD-3246,CUST-178,2026-04-04,Bengaluru,South,Fashion,Corporate,UPI,8.0,1560.0,907.96,0.1,3.5
+ORD-3247,CUST-108,2026-06-08,Bengaluru,South,Electronics,Small Business,Debit Card,8.0,13090.0,11040.22,0.0,4.1
+ORD-3248,CUST-181,2026-01-04,Chennai,South,Books,Corporate,UPI,4.0,630.0,391.1,0.05,4.5
+ORD-3249,CUST-211,2026-02-06,Hyderabad,South,Books,Consumer,Debit Card,5.0,870.0,626.8,0.0,4.2
+ORD-3250,CUST-172,2026-01-12,Delhi,North,Electronics,Corporate,UPI,9.0,31480.0,26357.87,0.05,4.8
+ORD-3251,CUST-153,2026-07-27,Bengaluru,South,Electronics,Consumer,Credit Card,4.0,20360.0,16164.69,0.2,3.8
+ORD-3252,CUST-116,2026-02-11,Hyderabad,South,Electronics,Small Business,UPI,7.0,34160.0,29364.18,0.0,4.4
+ORD-3253,CUST-185,2026-06-30,Mumbai,West,Fashion,Corporate,UPI,2.0,950.0,499.83,0.05,2.8
+ORD-3254,CUST-198,2026-09-21,Mumbai,West,Books,Corporate,Credit Card,6.0,910.0,664.12,0.2,4.2
+ORD-3255,CUST-191,2026-02-26,Chennai,South,Electronics,Corporate,Cash on Delivery,1.0,7660.0,5804.76,0.05,3.3
+ORD-3256,CUST-210,2026-07-20,Bengaluru,South,Books,Small Business,UPI,1.0,650.0,447.32,0.1,4.8
+ORD-3257,CUST-165,2026-10-20,Pune,West,Books,Small Business,UPI,2.0,320.0,230.97,0.0,4.2
+ORD-3258,CUST-163,2026-03-17,Chennai,South,Fashion,Consumer,Credit Card,8.0,3600.0,2073.61,0.05,2.9
+ORD-3259,CUST-167,2026-04-25,Bengaluru,South,Books,Small Business,Credit Card,9.0,770.0,514.81,0.1,3.6
+ORD-3260,CUST-170,2026-06-06,Chennai,South,Home & Kitchen,Consumer,Credit Card,6.0,7970.0,5677.56,0.15,4.1
+ORD-3261,CUST-107,2026-08-27,Mumbai,West,Home & Kitchen,Corporate,UPI,2.0,7380.0,4816.51,0.15,3.5
+ORD-3262,CUST-126,2026-09-29,Delhi,North,Home & Kitchen,Small Business,Credit Card,11.0,4130.0,3220.41,0.0,4.2
+ORD-3263,CUST-138,2026-04-15,Hyderabad,South,Beauty & Care,Consumer,Credit Card,5.0,1430.0,776.68,0.05,3.6
+ORD-3264,CUST-138,2026-10-25,Chennai,South,Books,Consumer,Credit Card,8.0,560.0,392.71,0.1,2.9
+ORD-3265,CUST-125,2026-09-13,Bengaluru,South,Home & Kitchen,Corporate,UPI,1.0,2810.0,1925.93,0.15,3.5
+ORD-3266,CUST-166,2026-10-22,Hyderabad,South,Electronics,Consumer,UPI,7.0,22900.0,19137.97,0.25,4.3
+ORD-3267,CUST-203,2026-06-15,Bengaluru,South,Home & Kitchen,Consumer,UPI,5.0,6280.0,4036.33,0.15,4.5
+ORD-3268,CUST-164,2026-01-28,Pune,West,Electronics,Corporate,Credit Card,,11600.0,8905.03,0.05,3.5
+ORD-3269,CUST-198,2026-06-20,Bengaluru,South,Home & Kitchen,Consumer,UPI,10.0,2660.0,1841.06,0.0,4.4
+ORD-3270,CUST-178,2026-11-28,Pune,West,Fashion,Consumer,UPI,3.0,3460.0,1963.74,0.05,3.4
+ORD-3271,CUST-121,2026-03-28,Chennai,South,Fashion,Consumer,Cash on Delivery,2.0,3300.0,1994.51,0.0,4.0
+ORD-3272,CUST-199,2026-06-29,Mumbai,West,Home & Kitchen,Consumer,Credit Card,9.0,3900.0,2685.01,0.05,3.6
+ORD-3273,CUST-210,2026-11-03,Bengaluru,South,Fashion,Corporate,Cash on Delivery,5.0,930.0,631.41,0.2,5.0
+ORD-3274,CUST-105,2026-01-07,Pune,West,Fashion,Corporate,Cash on Delivery,,1540.0,832.0,0.0,4.0
+ORD-3275,CUST-190,2026-02-02,Hyderabad,South,Beauty & Care,Small Business,Net Banking,1.0,830.0,461.8,0.1,3.9
+ORD-3276,CUST-189,2026-11-01,Pune,West,Beauty & Care,Consumer,Debit Card,1.0,1470.0,818.28,0.2,4.5
+ORD-3277,CUST-165,2026-02-05,Hyderabad,South,Fashion,Consumer,UPI,5.0,2060.0,1184.37,0.0,4.2
+ORD-3278,CUST-141,2026-04-20,Delhi,North,Home & Kitchen,Consumer,UPI,10.0,1460.0,1063.63,0.05,4.1
+ORD-3279,CUST-126,2026-03-22,Hyderabad,South,Fashion,Consumer,Credit Card,7.0,2610.0,1761.96,0.0,4.7
+ORD-3280,CUST-164,2026-05-20,Delhi,North,Beauty & Care,Consumer,Debit Card,,1170.0,635.73,0.1,4.4
+ORD-3281,CUST-125,2026-02-16,Bengaluru,South,Home & Kitchen,Consumer,Cash on Delivery,7.0,2450.0,1899.6,0.05,2.5
+ORD-3282,CUST-127,2026-08-26,Bengaluru,South,Home & Kitchen,Corporate,UPI,7.0,4810.0,3445.25,0.15,3.6
+ORD-3283,CUST-143,2026-02-15,Mumbai,West,Books,Small Business,Debit Card,2.0,270.0,193.09,0.05,5.0
+ORD-3284,CUST-103,2026-10-07,Pune,West,Electronics,Corporate,UPI,11.0,13730.0,11757.88,0.1,3.4
+ORD-3285,CUST-200,2026-11-21,Delhi,North,Beauty & Care,Consumer,Credit Card,2.0,1770.0,907.18,0.0,5.0
+ORD-3286,CUST-170,2026-04-13,Hyderabad,South,Electronics,Consumer,Credit Card,1.0,12800.0,10323.95,0.1,4.1
+ORD-3287,CUST-162,2026-05-12,Bengaluru,South,Electronics,Consumer,Credit Card,10.0,33860.0,26256.6,0.0,4.8
+ORD-3288,CUST-172,2026-07-02,Bengaluru,South,Electronics,Small Business,UPI,10.0,11520.0,9062.63,0.1,4.4
+ORD-3289,CUST-192,2026-10-09,Mumbai,West,Electronics,Consumer,Debit Card,7.0,21210.0,17968.6,0.2,3.4
+ORD-3290,CUST-186,2026-04-19,Hyderabad,South,Electronics,Consumer,Credit Card,9.0,36510.0,27925.43,0.0,4.1
+ORD-3291,CUST-180,2026-04-08,Hyderabad,South,Fashion,Corporate,UPI,2.0,1060.0,664.98,0.15,4.7
+ORD-3292,CUST-145,2026-10-28,Pune,West,Beauty & Care,Consumer,UPI,8.0,2100.0,1247.66,0.1,4.5
+ORD-3293,CUST-136,2026-08-20,Chennai,South,Beauty & Care,Small Business,Cash on Delivery,10.0,1530.0,833.3,0.05,
+ORD-3294,CUST-193,2026-07-30,Chennai,South,Beauty & Care,Consumer,Credit Card,,1330.0,719.63,0.2,5.0
+ORD-3295,CUST-196,2026-02-17,Bengaluru,South,Home & Kitchen,Small Business,Credit Card,5.0,2020.0,1529.4,0.0,4.8
+ORD-3296,CUST-192,2026-02-26,Delhi,North,Home & Kitchen,Consumer,Credit Card,4.0,6990.0,4835.07,0.2,4.0
+ORD-3297,CUST-131,2026-08-17,Bengaluru,South,Beauty & Care,Corporate,Credit Card,2.0,2100.0,1221.68,0.0,3.2
+ORD-3298,CUST-136,2026-05-18,Mumbai,West,Home & Kitchen,Consumer,Credit Card,6.0,5660.0,3845.08,0.15,4.5
+ORD-3299,CUST-181,2026-01-07,Mumbai,West,Home & Kitchen,Consumer,UPI,4.0,5880.0,4461.68,0.2,4.0
+ORD-3300,CUST-102,2026-09-27,Hyderabad,South,Home & Kitchen,Consumer,Credit Card,5.0,1260.0,818.52,0.1,4.0
+ORD-3301,CUST-109,2026-09-06,Mumbai,West,Home & Kitchen,Small Business,Credit Card,2.0,6700.0,4587.77,0.1,3.2
+ORD-3302,CUST-189,2026-10-14,Mumbai,West,Fashion,Corporate,Net Banking,6.0,2760.0,1800.53,0.0,3.4
+ORD-3303,CUST-174,2026-12-10,Delhi,North,Beauty & Care,Consumer,Debit Card,6.0,1780.0,1153.11,0.2,2.9
+ORD-3304,CUST-181,2026-08-31,Chennai,South,Home & Kitchen,Consumer,UPI,8.0,5640.0,3629.45,0.2,5.0
+ORD-3305,CUST-211,2026-04-08,Hyderabad,South,Home & Kitchen,Consumer,UPI,5.0,6310.0,4570.6,0.0,4.8
+ORD-3306,CUST-126,2026-01-19,Chennai,South,Fashion,Consumer,Cash on Delivery,3.0,2540.0,1518.46,0.05,4.0
+ORD-3307,CUST-132,2026-10-13,Mumbai,West,Home & Kitchen,Corporate,UPI,6.0,4540.0,3365.88,0.0,3.5
+ORD-3308,CUST-168,2026-07-22,Mumbai,West,Books,Consumer,Credit Card,8.0,450.0,279.48,0.05,3.9
+ORD-3309,CUST-145,2026-05-03,Mumbai,West,Home & Kitchen,Corporate,Debit Card,1.0,1940.0,1310.63,0.05,4.6
+ORD-3310,CUST-210,2026-07-23,Bengaluru,South,Home & Kitchen,Consumer,UPI,10.0,5380.0,3656.17,0.05,3.4
+ORD-3311,CUST-193,2026-06-19,Chennai,South,Beauty & Care,Small Business,UPI,10.0,1750.0,913.75,0.25,3.1
+ORD-3312,CUST-135,2026-11-04,Pune,West,Beauty & Care,Consumer,Debit Card,6.0,2180.0,1207.0,0.05,3.3
+ORD-3313,CUST-219,2026-09-26,Hyderabad,South,Electronics,Consumer,Net Banking,,10380.0,8480.36,0.15,5.0
+ORD-3314,CUST-126,2026-12-17,Mumbai,West,Fashion,Consumer,UPI,11.0,1170.0,639.74,0.2,3.7
+ORD-3315,CUST-162,2026-03-05,Hyderabad,South,Beauty & Care,Consumer,UPI,9.0,1100.0,697.1,0.0,4.5
+ORD-3316,CUST-214,2026-11-20,Hyderabad,South,Electronics,Corporate,Net Banking,4.0,27920.0,22213.61,0.2,3.4
+ORD-3317,CUST-108,2026-03-10,Mumbai,West,Electronics,Consumer,Cash on Delivery,8.0,27380.0,23219.65,0.05,4.1
+ORD-3318,CUST-126,2026-04-15,Hyderabad,South,Books,Consumer,Debit Card,9.0,250.0,176.27,0.1,5.0
+ORD-3319,CUST-131,2026-05-28,Bengaluru,South,Home & Kitchen,Small Business,UPI,4.0,6180.0,4112.91,0.25,3.1
+ORD-3320,CUST-163,2026-07-15,Mumbai,West,Fashion,Consumer,Cash on Delivery,10.0,1440.0,903.62,,4.8
+ORD-3321,CUST-114,2026-05-25,Chennai,South,Electronics,Corporate,Net Banking,2.0,33600.0,27390.76,0.05,3.2
+ORD-3322,CUST-111,2026-10-05,Bengaluru,South,Electronics,Consumer,UPI,2.0,33570.0,26412.63,0.0,4.5
+ORD-3323,CUST-154,2026-06-02,Hyderabad,South,Fashion,Corporate,Debit Card,3.0,3080.0,2086.44,0.05,3.7
+ORD-3324,CUST-139,2026-06-17,Hyderabad,South,Books,Consumer,Debit Card,3.0,280.0,184.14,0.0,4.9
+ORD-3325,CUST-140,2026-06-21,Mumbai,West,Books,Consumer,UPI,4.0,560.0,405.28,0.05,4.0
+ORD-3326,CUST-124,2026-02-06,Pune,West,Home & Kitchen,Consumer,Cash on Delivery,10.0,3270.0,2431.79,0.25,2.8
+ORD-3327,CUST-213,2026-05-13,Chennai,South,Home & Kitchen,Consumer,Net Banking,5.0,7000.0,4685.15,0.05,3.8
+ORD-3328,CUST-181,2026-08-22,Mumbai,West,Electronics,Small Business,UPI,4.0,15740.0,12265.96,0.15,4.6
+ORD-3329,CUST-164,2026-02-06,Mumbai,West,Fashion,Consumer,Debit Card,10.0,2430.0,1634.03,0.0,3.5
+ORD-3330,CUST-182,2026-02-27,Pune,West,Beauty & Care,Corporate,Debit Card,4.0,700.0,365.39,0.25,
+ORD-3331,CUST-136,2026-09-11,Mumbai,West,Electronics,Consumer,Net Banking,8.0,27060.0,22091.03,0.0,4.6
+ORD-3332,CUST-159,2026-03-24,Chennai,South,Electronics,Consumer,UPI,6.0,35280.0,28557.89,0.1,4.1
+ORD-3333,CUST-136,2026-05-29,Mumbai,West,Home & Kitchen,Consumer,UPI,8.0,8100.0,6017.95,0.2,3.4
+ORD-3334,CUST-105,2026-12-11,Delhi,North,Home & Kitchen,Consumer,Debit Card,11.0,5780.0,4163.3,0.05,3.6
+ORD-3335,CUST-108,2026-10-29,pune ,West,Books,Corporate,Debit Card,1.0,280.0,200.96,0.05,3.8
+ORD-3336,CUST-116,2026-12-11,Chennai,South,Fashion,Consumer,UPI,10.0,3130.0,2087.29,0.15,5.0
+ORD-3337,CUST-107,2026-09-15,Hyderabad,South,Books,Consumer,Cash on Delivery,8.0,350.0,221.4,0.0,4.5
+ORD-3338,CUST-188,2026-03-30,Delhi,North,Home & Kitchen,Consumer,Debit Card,3.0,3180.0,2169.83,0.05,3.5
+ORD-3339,CUST-155,2026-03-27,Bengaluru,South,Fashion,Small Business,UPI,9.0,1850.0,1245.42,0.1,4.0
+ORD-3340,CUST-188,2026-12-13,Hyderabad,South,Electronics,Corporate,UPI,5.0,28650.0,23729.94,,3.4
+ORD-3341,CUST-141,2026-05-11,Hyderabad,South,Electronics,Small Business,Net Banking,5.0,22760.0,17338.06,0.1,5.0
+ORD-3342,CUST-182,2026-11-09,Mumbai,West,Home & Kitchen,Consumer,UPI,3.0,6320.0,4168.43,0.05,4.5
+ORD-3343,CUST-171,2026-09-25,Mumbai,West,Beauty & Care,Corporate,Debit Card,11.0,1370.0,766.03,0.0,3.7
+ORD-3344,CUST-141,2026-01-20,Delhi,North,Fashion,Consumer,Credit Card,1.0,2750.0,1751.29,0.05,4.5
+ORD-3345,CUST-219,2026-03-31,Mumbai,West,Home & Kitchen,Small Business,UPI,9.0,1700.0,1152.63,0.05,5.0
+ORD-3346,CUST-158,2026-06-22,Bengaluru,South,Fashion,Consumer,UPI,9.0,810.0,446.66,0.25,3.7
+ORD-3347,CUST-116,2026-02-14,Bengaluru,South,Fashion,Small Business,Net Banking,10.0,3470.0,2158.58,0.05,4.0
+ORD-3348,CUST-216,2026-08-22,Hyderabad,South,Books,Corporate,UPI,10.0,620.0,442.39,0.2,4.1
+ORD-3349,CUST-111,2026-11-03,Delhi,North,Electronics,Small Business,UPI,9.0,25460.0,20326.65,0.05,3.6
+ORD-3350,CUST-150,2026-03-12,Bengaluru,South,Fashion,Consumer,Credit Card,10.0,2500.0,1318.68,0.05,3.9
+ORD-3351,CUST-117,2026-12-08,Hyderabad,South,Fashion,Corporate,Credit Card,10.0,2630.0,1565.3,,4.1
+ORD-3352,CUST-145,2026-08-04,Hyderabad,South,Books,Consumer,UPI,4.0,560.0,392.64,0.05,4.3
+ORD-3353,CUST-150,2026-02-22,Pune,West,Books,Consumer,Debit Card,8.0,700.0,455.39,0.1,4.3
+ORD-3354,CUST-141,2026-07-09,Bengaluru,South,Fashion,Consumer,UPI,10.0,1940.0,1054.87,0.2,4.1
+ORD-3355,CUST-121,2026-10-22,Pune,West,Fashion,Consumer,Credit Card,4.0,2260.0,1496.83,0.0,2.9
+ORD-3356,CUST-189,2026-09-06,Pune,West,Electronics,Small Business,UPI,1.0,36910.0,28234.39,0.1,4.2
+ORD-3357,CUST-157,2026-04-25,Pune,West,Electronics,Consumer,Credit Card,6.0,31440.0,26160.74,0.05,4.2
+ORD-3358,CUST-170,2026-02-26,Mumbai,West,Electronics,Consumer,UPI,11.0,14580.0,11114.75,0.15,3.5
+ORD-3359,CUST-133,2026-05-30,Pune,West,Fashion,Consumer,Credit Card,2.0,830.0,511.86,0.15,3.8
+ORD-3360,CUST-152,2026-01-08,Chennai,South,Electronics,Corporate,UPI,8.0,33250.0,25405.1,0.05,5.0
+ORD-3361,CUST-108,2026-12-12,Bengaluru,South,Beauty & Care,Consumer,Net Banking,1.0,1430.0,775.23,0.2,3.8
+ORD-3362,CUST-198,2026-12-16,Pune,West,Electronics,Consumer,Debit Card,10.0,28380.0,23059.37,0.05,4.6
+ORD-3363,CUST-127,2026-06-30,Hyderabad,South,Beauty & Care,Consumer,Cash on Delivery,11.0,1000.0,576.75,0.0,4.0
+ORD-3364,CUST-166,2026-01-28,Bengaluru,South,Home & Kitchen,Small Business,Net Banking,5.0,5570.0,3825.9,0.05,4.5
+ORD-3365,CUST-183,2026-05-24,pune ,West,Fashion,Consumer,Cash on Delivery,2.0,3780.0,2528.12,0.05,4.6
+ORD-3366,CUST-147,2026-01-14,Bengaluru,South,Home & Kitchen,Consumer,UPI,7.0,3200.0,2327.3,0.05,4.5
+ORD-3367,CUST-135,2026-03-19,Hyderabad,South,Fashion,Consumer,Credit Card,7.0,2120.0,1174.56,0.15,3.9
+ORD-3368,CUST-136,2026-06-14,bengaluru ,South,Books,Consumer,Debit Card,10.0,830.0,565.49,0.05,3.6
+ORD-3369,CUST-171,2026-02-05,Bengaluru,South,Electronics,Consumer,Credit Card,2.0,25730.0,22065.5,0.05,3.3
+ORD-3370,CUST-103,2026-08-15,Delhi,North,Fashion,Consumer,UPI,2.0,1600.0,1048.3,0.1,4.2
+ORD-3371,CUST-151,2026-06-01,Chennai,South,Fashion,Consumer,Debit Card,1.0,3750.0,2445.21,0.2,3.2
+ORD-3372,CUST-192,2026-03-26,Mumbai,West,Home & Kitchen,Consumer,UPI,,7960.0,5544.88,0.15,4.8
+ORD-3373,CUST-142,2026-05-27,Hyderabad,South,Books,Consumer,UPI,9.0,570.0,381.53,0.0,3.9
+ORD-3374,CUST-198,2026-07-01,Mumbai,West,Fashion,Corporate,Credit Card,1.0,3180.0,1929.61,0.2,3.6
+ORD-3375,CUST-104,2026-05-27,Hyderabad,South,Electronics,Consumer,UPI,5.0,7620.0,6483.19,0.1,1.8
+ORD-3376,CUST-149,2026-08-11,Delhi,North,Home & Kitchen,Consumer,UPI,3.0,7180.0,5465.33,0.1,3.2
+ORD-3377,CUST-165,2026-10-19,Bengaluru,South,Home & Kitchen,Consumer,UPI,6.0,2720.0,2091.5,0.1,
+ORD-3378,CUST-139,2026-12-18,Chennai,South,Home & Kitchen,Consumer,Credit Card,,1210.0,912.26,0.1,4.3
+ORD-3379,CUST-185,2026-10-05,Pune,West,Home & Kitchen,Small Business,Cash on Delivery,2.0,3030.0,2226.83,0.2,3.2
+ORD-3380,CUST-213,2026-12-01,Bengaluru,South,Electronics,Consumer,Credit Card,8.0,28510.0,23174.57,0.0,3.9
+ORD-3381,CUST-143,2026-10-31,Pune,West,Fashion,Consumer,UPI,3.0,1770.0,1101.56,0.0,3.9
+ORD-3382,CUST-174,2026-06-29,Delhi,North,Electronics,Small Business,UPI,7.0,14120.0,10756.11,0.25,3.5
+ORD-3383,CUST-184,2026-08-24,Chennai,South,Home & Kitchen,Consumer,UPI,8.0,5770.0,3849.76,0.05,4.0
+ORD-3384,CUST-103,2026-12-12,Chennai,South,Books,Consumer,Debit Card,9.0,500.0,369.07,0.0,4.3
+ORD-3385,CUST-175,2026-08-05,Pune,West,Fashion,Corporate,Credit Card,7.0,930.0,528.0,0.25,3.2
+ORD-3386,CUST-143,2026-08-30,Bengaluru,South,Fashion,Corporate,Debit Card,10.0,1960.0,1053.63,0.05,4.7
+ORD-3387,CUST-170,2026-10-12,Bengaluru,South,Electronics,Small Business,UPI,6.0,20170.0,16674.03,0.2,5.0
+ORD-3388,CUST-145,2026-07-03,Chennai,South,Electronics,Consumer,Net Banking,1.0,12150.0,10053.34,0.0,3.6
+ORD-3389,CUST-182,2026-01-28,Delhi,North,Beauty & Care,Corporate,Credit Card,10.0,950.0,585.24,0.1,4.1
+ORD-3390,CUST-112,2026-04-13,Mumbai,West,Beauty & Care,Consumer,Debit Card,4.0,1170.0,667.16,0.0,3.7
+ORD-3391,CUST-171,2026-12-15,Chennai,South,Electronics,Consumer,Debit Card,5.0,31010.0,23570.68,0.05,4.7
+ORD-3392,CUST-183,2026-08-24,Pune,West,Fashion,Corporate,Debit Card,2.0,1670.0,986.02,0.1,3.8
+ORD-3393,CUST-121,2026-10-12,Hyderabad,South,Beauty & Care,Small Business,Credit Card,8.0,1720.0,1010.95,0.1,2.9
+ORD-3394,CUST-211,2026-10-14,Pune,West,Beauty & Care,Small Business,UPI,2.0,1540.0,785.1,0.25,3.2
+ORD-3395,CUST-133,2026-07-10,Mumbai,West,Books,Small Business,Credit Card,5.0,650.0,465.83,0.15,3.5
+ORD-3396,CUST-129,2026-11-27,Hyderabad,South,Home & Kitchen,Consumer,Credit Card,8.0,7350.0,4766.52,0.05,3.9
+ORD-3397,CUST-132,2026-02-05,Pune,West,Home & Kitchen,Corporate,Cash on Delivery,11.0,6020.0,4307.49,0.05,5.0
+ORD-3398,CUST-127,2026-06-04,bengaluru ,South,Home & Kitchen,Consumer,UPI,5.0,2680.0,1966.06,0.25,4.4
+ORD-3399,CUST-214,2026-04-25,Delhi,North,Home & Kitchen,Consumer,Cash on Delivery,4.0,8430.0,5567.62,0.0,4.6
+ORD-3400,CUST-202,2026-06-23,Delhi,North,Books,Consumer,Debit Card,1.0,590.0,388.11,0.1,4.1
+ORD-3401,CUST-117,2026-12-05,Delhi,North,Fashion,Corporate,Net Banking,10.0,2340.0,1385.18,0.05,3.5
+ORD-3402,CUST-216,2026-01-05,Mumbai,West,Fashion,Consumer,UPI,7.0,2570.0,1641.88,0.15,5.0
+ORD-3403,CUST-115,2026-11-26,Chennai,South,Electronics,Corporate,Credit Card,6.0,15220.0,11878.55,0.25,3.6
+ORD-3404,CUST-142,2026-07-08,Delhi,North,Fashion,Consumer,UPI,1.0,3690.0,2122.53,0.2,3.4
+ORD-3405,CUST-127,2026-01-07,Mumbai,West,Beauty & Care,Consumer,Net Banking,2.0,1190.0,768.79,0.0,3.9
+ORD-3406,CUST-149,2026-02-09,Hyderabad,South,Electronics,Consumer,Debit Card,,27080.0,21408.24,0.05,3.7
+ORD-3407,CUST-154,2026-12-04,Bengaluru,South,Books,Consumer,UPI,9.0,620.0,382.84,0.0,4.1
+ORD-3408,CUST-205,2026-03-12,Bengaluru,South,Fashion,Consumer,UPI,4.0,880.0,465.96,0.15,5.0
+ORD-3409,CUST-139,2026-11-17,Bengaluru,South,Books,Small Business,UPI,8.0,680.0,426.05,0.0,3.5
+ORD-3410,CUST-107,2026-03-28,Chennai,South,Beauty & Care,Consumer,Credit Card,1.0,2010.0,1096.28,0.0,4.6
+ORD-3411,CUST-201,2026-04-20,Chennai,South,Home & Kitchen,Corporate,UPI,7.0,6130.0,4431.24,0.0,4.4
+ORD-3412,CUST-219,2026-04-28,Mumbai,West,Fashion,Consumer,Credit Card,2.0,2330.0,1422.56,0.1,3.5
+ORD-3413,CUST-102,2026-04-23,Hyderabad,South,Beauty & Care,Corporate,Cash on Delivery,3.0,620.0,369.43,0.1,4.1
+ORD-3414,CUST-210,2026-06-11,Chennai,South,Electronics,Corporate,Credit Card,3.0,30740.0,23402.93,0.0,4.9
+ORD-3415,CUST-188,2026-11-17,Mumbai,West,Beauty & Care,Corporate,Credit Card,9.0,1800.0,954.92,0.2,4.5
+ORD-3416,CUST-157,2026-09-23,Mumbai,West,Books,Consumer,Cash on Delivery,4.0,560.0,348.92,0.2,3.9
+ORD-3417,CUST-156,2026-12-12,Hyderabad,South,Fashion,Consumer,Credit Card,10.0,730.0,407.83,0.0,3.3
+ORD-3418,CUST-200,2026-07-23,Delhi,North,Home & Kitchen,Consumer,UPI,5.0,2080.0,1479.87,0.1,3.4
+ORD-3419,CUST-154,2026-02-26,Delhi,North,Beauty & Care,Consumer,UPI,9.0,1480.0,943.46,0.25,4.3
+ORD-3420,CUST-154,2026-05-04,Hyderabad,South,Fashion,Small Business,UPI,7.0,3740.0,2092.94,0.15,4.7
+ORD-3421,CUST-107,2026-09-11,Bengaluru,South,Home & Kitchen,Consumer,UPI,4.0,5720.0,4179.44,0.15,4.3
+ORD-3422,CUST-126,2026-11-18,Bengaluru,South,Beauty & Care,Consumer,UPI,10.0,990.0,569.56,0.15,3.8
+ORD-3423,CUST-119,2026-05-28,Chennai,South,Fashion,Small Business,UPI,5.0,2670.0,1771.92,0.25,3.7
+ORD-3424,CUST-107,2026-09-28,Delhi,North,Home & Kitchen,Small Business,UPI,9.0,4950.0,3352.34,0.0,4.3
+ORD-3425,CUST-161,2026-06-10,Hyderabad,South,Beauty & Care,Small Business,UPI,8.0,1530.0,831.68,0.15,4.1
+ORD-3426,CUST-177,2026-01-21,Bengaluru,South,Electronics,Small Business,Net Banking,3.0,24410.0,18451.71,0.0,3.7
+ORD-3427,CUST-177,2026-03-27,Hyderabad,South,Beauty & Care,Consumer,Debit Card,3.0,1730.0,952.23,0.2,3.9
+ORD-3428,CUST-202,2026-04-02,Bengaluru,South,Beauty & Care,Consumer,Credit Card,9.0,2170.0,1312.07,0.0,4.6
+ORD-3429,CUST-138,2026-11-15,Bengaluru,South,Electronics,Consumer,Credit Card,10.0,19500.0,15633.13,0.05,3.4
+ORD-3430,CUST-206,2026-07-12,Pune,West,Fashion,Consumer,Credit Card,1.0,970.0,578.04,0.0,5.0
+ORD-3431,CUST-133,2026-01-30,Mumbai,West,Beauty & Care,Consumer,Debit Card,6.0,1700.0,1085.25,0.25,3.2
+ORD-3432,CUST-215,2026-11-07,Pune,West,Fashion,Consumer,Cash on Delivery,8.0,1980.0,1218.05,0.05,5.0
+ORD-3433,CUST-211,2026-09-10,Hyderabad,South,Beauty & Care,Consumer,Credit Card,9.0,1380.0,808.22,0.15,3.1
+ORD-3434,CUST-212,2026-09-03,Hyderabad,South,Fashion,Consumer,UPI,7.0,3610.0,2020.49,0.1,4.3
+ORD-3435,CUST-201,2026-11-06,Pune,West,Beauty & Care,Consumer,UPI,3.0,1950.0,1213.04,0.0,4.6
+ORD-3436,CUST-174,2026-03-22,Mumbai,West,Fashion,Consumer,UPI,11.0,2070.0,1201.22,0.25,5.0
+ORD-3437,CUST-178,2026-07-07,Bengaluru,South,Fashion,Small Business,Credit Card,8.0,1500.0,785.0,0.1,4.7
+ORD-3438,CUST-166,2026-10-01,Chennai,South,Beauty & Care,Consumer,Debit Card,1.0,890.0,575.34,0.1,4.9
+ORD-3439,CUST-164,2026-05-08,Mumbai,West,Fashion,Corporate,Cash on Delivery,10.0,2890.0,1681.33,0.2,3.1
+ORD-3440,CUST-164,2026-02-13,Pune,West,Home & Kitchen,Small Business,Cash on Delivery,3.0,8190.0,5698.26,0.1,3.7
+ORD-3441,CUST-147,2026-11-05,Chennai,South,Electronics,Consumer,UPI,1.0,12310.0,9528.94,0.05,3.6
+ORD-3442,CUST-133,2026-08-30,Mumbai,West,Electronics,Small Business,UPI,2.0,14830.0,12702.1,0.1,4.4
+ORD-3443,CUST-141,2026-10-17,Delhi,North,Beauty & Care,Small Business,Debit Card,4.0,770.0,474.38,0.1,3.8
+ORD-3444,CUST-181,2026-05-21,Mumbai,West,Books,Small Business,UPI,6.0,570.0,355.9,0.05,4.4
+ORD-3445,CUST-121,2026-02-25,Bengaluru,South,Fashion,Consumer,Credit Card,8.0,3250.0,2096.37,0.25,4.4
+ORD-3446,CUST-158,2026-08-24,Hyderabad,South,Electronics,Corporate,Net Banking,3.0,36380.0,28890.6,0.15,2.3
+ORD-3447,CUST-197,2026-08-30,Hyderabad,South,Home & Kitchen,Small Business,Credit Card,11.0,7040.0,4653.9,0.2,4.2
+ORD-3448,CUST-198,2026-07-11,Delhi,North,Books,Small Business,UPI,1.0,470.0,290.52,0.0,4.1
+ORD-3449,CUST-133,2026-10-19,Chennai,South,Books,Corporate,Credit Card,9.0,540.0,392.03,0.0,3.9
+ORD-3450,CUST-177,2026-07-23,Delhi,North,Home & Kitchen,Small Business,Debit Card,3.0,5510.0,3617.34,0.0,3.8
+ORD-3451,CUST-167,2026-11-13,Hyderabad,South,Books,Consumer,Debit Card,3.0,790.0,524.83,0.1,4.0
+ORD-3452,CUST-111,2026-06-27,Mumbai,West,Home & Kitchen,Consumer,Cash on Delivery,6.0,6720.0,4942.52,0.1,4.6
+ORD-3453,CUST-174,2026-09-10,Mumbai,West,Electronics,Consumer,UPI,11.0,8870.0,7165.47,0.0,3.5
+ORD-3454,CUST-134,2026-07-03,Chennai,South,Books,Consumer,Net Banking,6.0,850.0,527.92,0.05,3.5
+ORD-3455,CUST-126,2026-02-28,Pune,West,Electronics,Consumer,UPI,11.0,20880.0,16805.04,0.2,4.2
+ORD-3456,CUST-145,2026-06-01,Hyderabad,South,Electronics,Corporate,UPI,8.0,9180.0,7742.8,,3.9
+ORD-3457,CUST-172,2026-08-25,Pune,West,Fashion,Small Business,Cash on Delivery,10.0,1600.0,914.43,0.0,3.3
+ORD-3458,CUST-187,2026-09-25,Mumbai,West,Books,Consumer,Net Banking,7.0,880.0,597.47,0.05,5.0
+ORD-3459,CUST-211,2026-07-26,Delhi,North,Fashion,Corporate,Cash on Delivery,4.0,3710.0,2428.53,0.05,4.0
+ORD-3460,CUST-210,2026-01-16,Chennai,South,Fashion,Consumer,Credit Card,10.0,3070.0,1966.22,0.1,3.7
+ORD-3461,CUST-114,2026-05-15,Pune,West,Fashion,Corporate,Cash on Delivery,9.0,3550.0,1947.68,0.0,4.7
+ORD-3462,CUST-201,2026-12-13,chennai ,South,Fashion,Small Business,Credit Card,11.0,2050.0,1373.17,0.05,3.0
+ORD-3463,CUST-183,2026-05-23,Mumbai,West,Beauty & Care,Consumer,Debit Card,3.0,1460.0,855.6,0.0,4.8
+ORD-3464,CUST-179,2026-01-17,Hyderabad,South,Home & Kitchen,Consumer,Net Banking,10.0,2690.0,1748.89,0.2,4.1
+ORD-3465,CUST-106,2026-07-13,Bengaluru,South,Electronics,Corporate,Cash on Delivery,8.0,28430.0,23571.83,0.0,3.9
+ORD-3466,CUST-151,2026-01-19,Bengaluru,South,Fashion,Corporate,UPI,9.0,1850.0,1186.94,0.0,3.6
+ORD-3467,CUST-186,2026-02-19,Bengaluru,South,Fashion,Corporate,UPI,11.0,2990.0,1638.11,0.05,4.6
+ORD-3468,CUST-204,2026-01-07,Pune,West,Beauty & Care,Corporate,Cash on Delivery,7.0,1660.0,907.22,0.2,4.7
+ORD-3469,CUST-216,2026-07-04,Hyderabad,South,Books,Consumer,UPI,7.0,820.0,538.83,0.0,3.5
+ORD-3470,CUST-149,2026-08-21,Bengaluru,South,Home & Kitchen,Small Business,Credit Card,11.0,3280.0,2144.57,0.0,4.5
+ORD-3471,CUST-126,2026-07-12,Bengaluru,South,Fashion,Corporate,Credit Card,8.0,1810.0,968.43,0.1,4.8
+ORD-3472,CUST-114,2026-07-26,Bengaluru,South,Books,Small Business,Net Banking,8.0,370.0,270.58,0.1,3.8
+ORD-3473,CUST-141,2026-07-12,Chennai,South,Electronics,Consumer,UPI,2.0,29640.0,24944.31,0.05,3.5
+ORD-3474,CUST-153,2026-06-04,Hyderabad,South,Books,Consumer,UPI,4.0,260.0,191.91,0.0,3.2
+ORD-3475,CUST-120,2026-10-27,Mumbai,West,Fashion,Consumer,UPI,3.0,1090.0,615.01,0.15,4.6
+ORD-3476,CUST-184,2026-10-02,Delhi,North,Books,Consumer,Credit Card,1.0,380.0,228.54,0.15,4.2
+ORD-3477,CUST-154,2026-12-14,Pune,West,Electronics,Small Business,UPI,,25790.0,21403.43,0.05,3.3
+ORD-3478,CUST-164,2026-06-10,Chennai,South,Fashion,Corporate,UPI,7.0,2780.0,1641.07,0.15,3.6
+ORD-3479,CUST-144,2026-02-03,Delhi,North,Electronics,Consumer,UPI,2.0,24950.0,20269.08,0.1,
+ORD-3480,CUST-121,2026-03-11,Hyderabad,South,Books,Consumer,UPI,4.0,620.0,411.87,0.2,4.4
+ORD-3481,CUST-162,2026-07-31,Hyderabad,South,Electronics,Small Business,Net Banking,7.0,21750.0,17058.04,0.2,4.4
+ORD-3482,CUST-128,2026-10-01,Mumbai,West,Home & Kitchen,Small Business,Net Banking,8.0,3630.0,2542.99,0.1,3.5
+ORD-3483,CUST-130,2026-08-01,Pune,West,Electronics,Small Business,UPI,4.0,24680.0,20591.44,0.05,4.0
+ORD-3484,CUST-176,2026-05-11,Hyderabad,South,Books,Consumer,Credit Card,9.0,650.0,460.44,0.0,4.8
+ORD-3485,CUST-148,2026-04-11,Hyderabad,South,Home & Kitchen,Small Business,Credit Card,3.0,3220.0,2136.08,0.05,3.7
+ORD-3486,CUST-215,2026-03-28,Hyderabad,South,Fashion,Corporate,UPI,9.0,2940.0,1557.72,0.0,3.6
+ORD-3487,CUST-184,2026-02-01,Mumbai,West,Electronics,Small Business,Debit Card,2.0,18200.0,14692.62,0.0,4.9
+ORD-3488,CUST-131,2026-12-20,Pune,West,Electronics,Small Business,Credit Card,2.0,7580.0,6325.03,0.15,3.4
+ORD-3489,CUST-102,2026-03-03,Chennai,South,Home & Kitchen,Small Business,UPI,9.0,1750.0,1184.08,0.1,3.5
+ORD-3490,CUST-105,2026-05-12,Chennai,South,Fashion,Small Business,UPI,5.0,1190.0,710.31,0.2,
+ORD-3491,CUST-192,2026-08-16,Delhi,North,Beauty & Care,Consumer,Credit Card,10.0,960.0,569.97,0.05,3.8
+ORD-3492,CUST-206,2026-11-17,Bengaluru,South,Home & Kitchen,Consumer,Credit Card,5.0,6600.0,4502.47,0.0,4.7
+ORD-3493,CUST-186,2026-09-27,Bengaluru,South,Electronics,Consumer,Credit Card,4.0,14750.0,11388.61,0.0,4.1
+ORD-3494,CUST-102,2026-08-23,Mumbai,West,Electronics,Corporate,UPI,3.0,23270.0,18431.3,0.0,4.3
+ORD-3495,CUST-122,2026-03-18,Bengaluru,South,Fashion,Small Business,Credit Card,1.0,660.0,393.87,0.15,2.7
+ORD-3496,CUST-178,2026-06-08,Mumbai,West,Home & Kitchen,Consumer,UPI,10.0,4080.0,2821.5,0.0,5.0
+ORD-3497,CUST-144,2026-05-01,Delhi,North,Electronics,Corporate,Cash on Delivery,11.0,24500.0,19063.29,0.1,3.3
+ORD-3498,CUST-123,2026-10-03,Hyderabad,South,Fashion,Corporate,Credit Card,3.0,2080.0,1394.43,0.1,3.8
+ORD-3499,CUST-153,2026-12-09,Bengaluru,South,Beauty & Care,Consumer,Credit Card,5.0,1380.0,852.07,0.15,4.3
+ORD-3500,CUST-211,2026-07-02,Delhi,North,Fashion,Consumer,Net Banking,6.0,2210.0,1212.86,0.1,4.0
+ORD-3011,CUST-111,2026-01-31,Bengaluru,South,Books,Corporate,Debit Card,2.0,870.0,554.0,0.05,4.4
+ORD-3056,CUST-176,2026-02-16,Mumbai,West,Beauty & Care,Corporate,Debit Card,6.0,2090.0,1237.75,0.15,3.8
+ORD-3121,CUST-200,2026-10-26,Mumbai,West,Books,Consumer,Credit Card,7.0,840.0,510.1,0.1,3.6
+ORD-3211,CUST-192,2026-07-05,Mumbai,West,Beauty & Care,Small Business,Cash on Delivery,5.0,730.0,458.59,0.25,5.0
+ORD-3316,CUST-214,2026-11-20,Hyderabad,South,Electronics,Corporate,Net Banking,4.0,27920.0,22213.61,0.2,3.4
+ORD-3421,CUST-107,2026-09-11,Bengaluru,South,Home & Kitchen,Consumer,UPI,4.0,5720.0,4179.44,0.15,4.3
